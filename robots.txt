@@ -4,3 +4,4 @@ Disallow: /preview.png
 Disallow: /preview-v2.png
 
 Sitemap: https://www.truliblessed.com/sitemap.xml
+Sitemap: https://www.truliblessed.com/bible/sitemap.xml

@@ -1,0 +1,114 @@
+/* Truli Blessed Bible (/bible/). Builds on /css/style.css tokens. No external assets. */
+.bb-main{max-width:760px;margin:0 auto;padding:calc(var(--hdr-h,72px) + 1.5rem) 1.1rem 3rem}
+.bb-main.wide{max-width:1040px}
+.bb-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 1rem;padding:0;font-size:.9rem;color:#c9bfa9}
+.bb-crumbs li+li::before{content:"›";margin-right:.35rem;color:var(--gold)}
+.bb-crumbs a{color:#e9dcc0}
+.bb-head h1{font-size:clamp(2rem,6vw,3rem);margin:.2rem 0 .2rem}
+.bb-ver{margin:0 0 1.2rem;color:var(--gold);font-weight:700;letter-spacing:.04em}
+.bb-lead{color:#d9cfbb;max-width:60ch}
+.bb-form{display:flex;gap:.5rem;flex-wrap:nowrap;justify-content:flex-start;align-items:stretch;margin:1rem 0 1.5rem;max-width:640px}
+.bb-form label{flex:1 1 auto;display:block;margin:0;min-width:0}
+.bb-form input{width:100%;max-width:none;flex:none;margin:0;min-height:48px;font:inherit;font-size:1.05rem;padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(227,168,58,.5);background:#0b1022;color:var(--cream)}
+.bb-form input::placeholder{color:#9aa3b8}
+.bb-form button{min-height:48px;font:800 1rem "Bricolage Grotesque","DM Sans",sans-serif;text-transform:uppercase;letter-spacing:.04em;border:0;border-radius:10px;padding:.7rem 1.3rem;background:var(--gold);color:var(--midnight);cursor:pointer}
+.bb-form button:focus-visible,.bb-more:focus-visible,.bb-main a:focus-visible,.bb-bybook summary:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
+.bb-hint{font-size:.92rem;color:#b9b2a2;margin:-1rem 0 1.5rem}
+.bb-hint a{color:#f2d58e}
+.bb-text{font:400 1.15rem/1.85 "DM Sans",system-ui,sans-serif;color:#f6eedc}
+.bb-text p{margin:0 0 1rem}
+.bb-text p.q1,.bb-text p.q2,.bb-text p.li1,.bb-text p.li2,.bb-text p.pmo,.bb-text p.qr,.bb-text p.pc{margin:0 0 .15rem}
+.bb-text p.q1{padding-left:1.2rem;text-indent:-1rem}
+.bb-text p.q2{padding-left:2.4rem;text-indent:-1rem}
+.bb-text p.li1{padding-left:1.4rem}
+.bb-text p.li2{padding-left:2.6rem}
+.bb-text p.pc{text-align:center}
+.bb-text p.qr{text-align:right;font-style:italic}
+.bb-text p.stanza{margin-top:1rem}
+.bb-text p.pmo{padding-left:.8rem}
+.bb-sh{font:700 1.2rem/1.3 "Bricolage Grotesque","DM Sans",sans-serif;color:var(--glow);margin:2rem 0 .6rem;letter-spacing:0}
+.bb-sh2{font-size:1.05rem;color:#f2d58e}
+.bb-ms{font:800 1.4rem/1.2 "Bricolage Grotesque",sans-serif;color:var(--gold);text-transform:uppercase;letter-spacing:.08em;margin:2rem 0 .3rem}
+.bb-mr{margin:0 0 1rem;color:#c9bfa9;font-size:.95rem}
+.bb-qa{font:700 1rem "Bricolage Grotesque",sans-serif;color:var(--gold);margin:1.4rem 0 .3rem}
+.vn{font-size:.62em;font-weight:700;color:var(--gold);margin-right:.18em;vertical-align:super;line-height:0}
+.v:target{background:rgba(255,214,107,.18);box-shadow:0 0 0 3px rgba(255,214,107,.18);border-radius:4px}
+.bb-pager{display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap;margin:2.5rem 0 0;padding-top:1.2rem;border-top:1px solid rgba(244,233,211,.12)}
+.bb-pager a{display:inline-block;padding:.6rem .9rem;border:1px solid rgba(227,168,58,.4);border-radius:10px;text-decoration:none;min-height:44px}
+.bb-pager span{flex:1}
+.bb-grid{list-style:none;padding:0;margin:0 0 2rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(3.2rem,1fr));gap:.5rem}
+.bb-grid a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:10px;background:rgba(30,42,74,.7);border:1px solid rgba(244,233,211,.1);text-decoration:none;font-weight:700}
+.bb-grid a:hover{border-color:var(--gold)}
+.bb-books{list-style:none;padding:0;margin:0 0 2rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(10.5rem,1fr));gap:.45rem}
+.bb-books a{display:block;padding:.65rem .8rem;min-height:44px;border-radius:10px;background:rgba(30,42,74,.6);border:1px solid rgba(244,233,211,.08);text-decoration:none;color:var(--cream)}
+.bb-books a:hover{border-color:var(--gold);color:var(--glow)}
+.bb-main h2{font-size:clamp(1.4rem,4vw,1.9rem);margin:2rem 0 .8rem}
+.bb-examples{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;padding:0;margin:0 0 1.5rem}
+.bb-examples a{display:inline-block;padding:.45rem .8rem;border-radius:999px;border:1px solid rgba(227,168,58,.45);text-decoration:none;font-size:.95rem;min-height:40px}
+.bb-results{list-style:none;padding:0;margin:0}
+.bb-results li{padding:.9rem 0;border-bottom:1px solid rgba(244,233,211,.1)}
+.bb-results li>a{font-weight:700}
+.bb-snip{margin:.25rem 0 0;color:#f0e7d4}
+.bb-results mark,.bb-text mark{background:rgba(255,214,107,.28);color:inherit;border-radius:3px;padding:0 .1em}
+.bb-tag{color:#c9bfa9;font-size:.85em;font-weight:400}
+.bb-count{font-weight:700;color:#f2d58e}
+.bb-msg{padding:.9rem 1rem;border-radius:12px;background:rgba(30,42,74,.75);border:1px solid rgba(227,168,58,.3)}
+.bb-more{display:block;margin:1.2rem auto 0;min-height:48px;padding:.7rem 1.3rem;border-radius:10px;border:1px solid var(--gold);background:transparent;color:var(--glow);font:700 1rem "DM Sans",sans-serif;cursor:pointer}
+.bb-more[hidden]{display:none}
+.bb-bybook{margin:0 0 1rem}
+.bb-bybook summary{cursor:pointer;color:var(--glow);padding:.6rem 0;min-height:44px}
+.bb-bybook ul{list-style:none;padding:0;margin:.4rem 0 0;display:flex;flex-wrap:wrap;gap:.35rem .8rem;font-size:.92rem}
+.bb-bybook a[aria-current]{color:var(--cream);font-weight:700;text-decoration:none}
+.bb-passage h2{margin-top:.5rem}
+.bb-quote{margin:0;padding:0;border:0}
+.bb-ch{font-size:1rem;color:var(--gold);margin:1.2rem 0 .4rem}
+.bb-ctx{margin:1rem 0 0}
+.bb-topic{margin:0 0 1.4rem;padding:1rem 1.1rem;border-radius:14px;background:rgba(30,42,74,.55);border:1px solid rgba(244,233,211,.08)}
+.bb-topic blockquote{margin:0;font-size:1.1rem;line-height:1.7;color:#f6eedc}
+.bb-topic cite{display:block;margin-top:.45rem;font-style:normal;font-weight:700;color:var(--gold)}
+.bb-topic figcaption{margin-top:.35rem;font-size:.92rem}
+.bb-topics{list-style:none;padding:0;margin:0 0 2rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:.6rem}
+.bb-topics a{display:block;padding:.85rem 1rem;border-radius:12px;background:rgba(30,42,74,.6);border:1px solid rgba(244,233,211,.08);text-decoration:none;color:var(--cream);min-height:44px}
+.bb-topics a b{display:block;color:var(--glow)}
+.bb-topics a span{font-size:.9rem;color:#c9bfa9}
+.bb-note{font-size:.92rem;color:#b9b2a2}
+.bb-foot .bb-attrib{max-width:70ch;margin-left:auto;margin-right:auto;font-size:.88rem}
+.bb-foot a{color:#f2d58e}
+@media print{.tb-header,.tb-sheet,.bb-form,.bb-hint,.bb-pager,.bb-crumbs,.skip,footer nav{display:none!important}body{background:#fff;color:#000}.bb-main{padding:0}.bb-text,.bb-text p{color:#000}.vn{color:#555}.bb-sh{color:#000}}
+/* language link + Spanish (BLL) reader additions */
+.bb-lang{margin:-.6rem 0 1rem;font-size:.95rem}
+.bb-lang a{display:inline-block;padding:.3rem .7rem;border:1px solid rgba(227,168,58,.45);border-radius:999px;text-decoration:none}
+.bb-lang a:hover,.bb-lang a:focus-visible{background:rgba(227,168,58,.15)}
+.bb-review{margin:0 0 1.2rem;padding:.6rem .9rem;border-radius:10px;border:1px dashed rgba(227,168,58,.55);background:rgba(227,168,58,.08);font-size:.92rem}
+.bb-review b{color:var(--gold);margin-right:.3rem}
+.bb-fn{display:block;margin:.35rem 0 .6rem;padding:.45rem .7rem;border-left:3px solid rgba(227,168,58,.5);font-size:.9rem;color:#cfc8b8;background:rgba(30,42,74,.45)}
+.bb-fn b{color:var(--gold);font-weight:700;margin-right:.25rem}
+.bb-d,.bb-sp{font-style:italic}
+/* Spanish house rule: divine name in small caps (source text stays «Señor», so screen readers say «Señor») */
+.yhwh{font-variant:small-caps;letter-spacing:.02em}
+.bb-hrnotice{margin:0 0 1.2rem;padding:.6rem .9rem;border-radius:10px;border:1px solid rgba(227,168,58,.35);background:rgba(30,42,74,.45);font-size:.92rem}
+.bb-hrnotice p{margin:.2rem 0}
+.bb-yhwh-note{font-style:italic}
+.bb-ver .bb-tag{font-size:.85em;opacity:.85}
+.bb-note{overflow-wrap:anywhere}
+/* footnote markers + section note lists (Spanish reader) */
+.bb-fnref{font-size:.68em;line-height:0;vertical-align:super;margin-left:.08em}
+.bb-fnref a,.bb-fnback{color:var(--gold);text-decoration:none;font-weight:700;padding:.1em .22em;border-radius:4px}
+.bb-fnref a:hover,.bb-fnback:hover{text-decoration:underline}
+.bb-fnref a:focus-visible,.bb-fnback:focus-visible{outline:2px solid var(--gold);outline-offset:2px;background:rgba(227,168,58,.15)}
+.bb-notes{list-style:none;margin:.4rem 0 1.2rem;padding:.55rem 0 0;border-top:1px solid rgba(227,168,58,.3);font-size:.86rem;color:#cfc8b8}
+.bb-notes li{margin:.2rem 0;padding:.1rem .3rem;border-radius:6px}
+.bb-notes li:target{background:rgba(227,168,58,.12)}
+.bb-notes .bb-fnback{margin-right:.25rem}
+.bb-notes b{color:var(--gold);font-weight:700;margin-right:.2rem}
+.bb-yhwh-note .bb-fntext{font-style:italic}
+.bb-text [id^="v"],.bb-notes li,.bb-fnref a{scroll-margin-top:5.5rem}
+/* Featured-verse card (Nov 15, 2026; featured.json) */
+.bb-feat{margin:0 0 1.4rem;padding:.9rem 1.2rem 1rem;border-color:rgba(255,214,107,.45);box-shadow:0 0 0 1px rgba(255,214,107,.12),0 10px 30px rgba(0,0,0,.25)}
+.bb-feat-k{margin:0 0 .3rem;font:800 .78rem/1 "DM Sans",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--gold)}
+.bb-feat blockquote{margin:0;font:400 1.3rem/1.55 "DM Sans",system-ui,sans-serif;color:#fff7e6}
+.bb-feat cite{display:block;margin-top:.5rem;font-style:normal;font-weight:700;font-size:1rem}
+.bb-feat cite a{color:var(--glow)}
+.bb-feat-ctx,.bb-feat-rel{margin:.7rem 0 0;font-size:.95rem;color:#d9cfbb}
+.bb-feat-rel a,.bb-feat-ctx a{color:#f2d58e}
+.v.feat{background:rgba(255,214,107,.12);box-shadow:0 0 0 3px rgba(255,214,107,.12);border-radius:4px}
